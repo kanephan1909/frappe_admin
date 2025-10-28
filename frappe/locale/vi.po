@@ -1,0 +1,101 @@
+# Vietnamese translations for Frappe core (subset)
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+#: frappe/www/me.html
+msgid "My Account"
+msgstr "Tài khoản của tôi"
+
+#: frappe/www/me.html
+msgid "Edit Profile"
+msgstr "Chỉnh sửa hồ sơ"
+
+#: frappe/www/me.html
+msgid "Reset Password"
+msgstr "Đặt lại mật khẩu"
+
+#: frappe/www/me.html
+msgid "Reset the password for your account"
+msgstr "Đặt lại mật khẩu cho tài khoản của bạn"
+
+#: frappe/www/me.html
+msgid "Manage third party apps"
+msgstr "Quản lý ứng dụng bên thứ ba"
+
+#: frappe/www/me.html
+msgid "To manage your authorized third party apps"
+msgstr "Quản lý các ứng dụng bên thứ ba đã được bạn cấp quyền"
+
+#: frappe/www/me.html
+msgid "Manage your apps"
+msgstr "Quản lý ứng dụng của bạn"
+
+#: frappe/www/me.html
+msgid "Request Account Deletion"
+msgstr "Yêu cầu xóa tài khoản"
+
+#: frappe/www/me.html
+msgid "Send a request to delete your account"
+msgstr "Gửi yêu cầu xóa tài khoản của bạn"
+
+#: frappe/www/me.html
+msgid "Delete Account"
+msgstr "Xóa tài khoản"
+
+#: frappe/public/js/frappe/web_form/web_form.js
+msgid "Are you sure you want to delete this record?"
+msgstr "Bạn có chắc muốn xóa bản ghi này không?"
+
+# Common confirm dialog buttons
+msgid "Confirm"
+msgstr "Xác nhận"
+
+msgid "Yes"
+msgstr "Có"
+
+msgid "No"
+msgstr "Không"
+
+
+#: frappe/core/web_form/edit_profile/edit_profile.json
+msgid "Middle Name (Optional)"
+msgstr "Tên đệm (không bắt buộc)"
+
+#: frappe/core/web_form/edit_profile/edit_profile.json
+msgid "Profile Picture"
+msgstr "Ảnh đại diện"
+
+#: frappe/core/web_form/edit_profile/edit_profile.json
+msgid "Mobile Number"
+msgstr "Số điện thoại"
+
+#: frappe/www/update-password.html
+msgid "Set Password"
+msgstr "Thiết lập mật khẩu"
+
+#: frappe/www/update-password.html
+msgid "Old Password"
+msgstr "Mật khẩu cũ"
+
+#: frappe/www/update-password.html
+msgid "New Password"
+msgstr "Mật khẩu mới"
+
+#: frappe/www/update-password.html
+msgid "Confirm Password"
+msgstr "Xác nhận mật khẩu"
+
+#: frappe/www/third_party_apps.html
+msgid "Third Party Apps"
+msgstr "Ứng dụng bên thứ ba"
+
+#: frappe/www/third_party_apps.html
+msgid "No Active Sessions"
+msgstr "Không có phiên nào đang hoạt động"
+
+#: frappe/www/third_party_apps.html
+msgid "Looks like you haven’t added any third party apps."
+msgstr "Có vẻ bạn chưa thêm ứng dụng bên thứ ba nào."
+
+
